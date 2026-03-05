@@ -1,0 +1,19 @@
+command:
+  - "python"
+  - "-m"
+  - "uvicorn"
+  - "app:app"
+  - "--host"
+  - "0.0.0.0"
+  - "--port"
+  - "8000"
+
+env:
+  - name: SERVING_ENDPOINT
+    value: databricks-claude-sonnet-4-5
+  - name: WAREHOUSE_ID
+    value: 2493f72e171308c0
+  - name: UC_CATALOG
+    value: vdm_classic_aerfvt_catalog
+  - name: UC_SCHEMA
+    value: iot
